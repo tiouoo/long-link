@@ -1,0 +1,14 @@
+{
+  "name": "long-link",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.2.0" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js --dev"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

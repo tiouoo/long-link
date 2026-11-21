@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>长长长长长长链接</title>
+    <link rel="stylesheet" href="/assets/style.css" />
+    <script type="module" src="/assets/main.js"></script>
+  </head>
+  <body>
+    <main class="generator" aria-label="Long Link">
+      <form id="generator">
+        <label class="sr-only" for="target">目标链接</label>
+        <textarea
+          id="target"
+          name="target"
+          rows="3"
+          wrap="soft"
+          inputmode="url"
+          placeholder="https://"
+          autocomplete="off"
+          spellcheck="false"
+          dir="ltr"
+          required
+        ></textarea>
+        <div class="controls">
+          <div class="symbol-field">
+            <label for="zero">0<span class="sr-only"> 的字符</span></label>
+            <input
+              id="zero"
+              name="zero"
+              type="text"
+              value="i"
+              pattern="."
+              autocomplete="off"
+              autocapitalize="off"
+              spellcheck="false"
+              required
+            />
+          </div>
+          <div class="symbol-field">
+            <label for="one">1<span class="sr-only"> 的字符</span></label>
+            <input
+              id="one"
+              name="one"
+              type="text"
+              value="I"
+              pattern="."
+              autocomplete="off"
+              autocapitalize="off"
+              spellcheck="false"
+              required
+            />
+          </div>
+          <button class="primary" id="generate" type="submit">生成</button>
+        </div>
+        <p class="error" id="form-error" role="alert" hidden></p>
+      </form>
+      <section class="result" id="result" aria-labelledby="result-label" hidden>
+        <div class="result-heading">
+          <label id="result-label" for="long-link"> 生成结果</label>
+          <button class="secondary" id="copy" type="button">复制</button>
+        </div>
+        <textarea
+          id="long-link"
+          rows="3"
+          readonly
+          spellcheck="false"
+          dir="ltr"
+        ></textarea>
+      </section>
+      <span class="sr-only" id="status" role="status"></span>
+    </main>
+  </body>
+</html>
